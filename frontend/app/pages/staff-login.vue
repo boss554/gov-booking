@@ -72,7 +72,7 @@ const demo = [
         <UiButton type="submit" block size="lg" :loading="loading" :disabled="!email || !password" icon-right="lucide:log-in">Sign in</UiButton>
       </form>
 
-      <div v-if="config.public.showDemoAccounts" class="mt-5 rounded-xl border border-dashed border-line bg-cream/60 p-3">
+      <div v-if="config.public.showDemoAccounts" class="mt-5 rounded-xl border border-dashed border-line bg-bg/60 p-3">
         <p class="label-caps flex items-center gap-1.5"><Icon name="lucide:key-round" class="size-3" /> Demo accounts</p>
         <button
           v-for="account in demo" :key="account.email" type="button"
@@ -84,7 +84,7 @@ const demo = [
       </div>
 
       <p class="mt-5 text-center text-[13px] text-muted">
-        Visiting the museum? <NuxtLink to="/sign-in" class="font-semibold text-gold-600 hover:underline">Visitor sign in</NuxtLink>
+        Visiting the museum? <NuxtLink to="/sign-in" class="font-semibold text-primary-hover hover:underline">Visitor sign in</NuxtLink>
       </p>
     </div>
   </div>

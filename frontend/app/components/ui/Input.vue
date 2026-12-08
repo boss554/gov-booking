@@ -24,10 +24,10 @@ defineExpose({ focus: () => input.value?.focus(), el: input })
 const shell = computed(() => [
   'flex h-11 items-center gap-2 rounded-control border px-3 transition focus-within:ring-2',
   props.dark
-    ? 'border-white/10 bg-navy-900 text-white focus-within:border-gold-300/70 focus-within:ring-gold-500/25'
+    ? 'border-white/10 bg-secondary-900 text-white focus-within:border-primary-light/70 focus-within:ring-primary/25'
     : props.error
       ? 'border-danger/60 bg-white focus-within:ring-danger/15'
-      : 'border-line bg-white focus-within:border-gold-500 focus-within:ring-gold-500/20',
+      : 'border-line bg-white focus-within:border-primary focus-within:ring-primary/20',
 ])
 </script>
 

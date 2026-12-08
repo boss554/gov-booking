@@ -23,11 +23,11 @@ defineProps<{
       <p class="flex justify-between"><span class="text-muted">Garden &amp; campus pass</span><span>{{ formatInr(gardenTotal) }}</span></p>
       <p class="flex justify-between"><span class="text-muted">Venue admissions</span><span>{{ formatInr(venuesTotal) }}</span></p>
     </div>
-    <div class="mt-4 flex items-center justify-between rounded-xl bg-linear-to-r from-[#f8f1e3] to-[#fbf7ef] px-4 py-3">
+    <div class="mt-4 flex items-center justify-between rounded-xl bg-linear-to-r from-primary-soft to-surface-alt px-4 py-3">
       <div>
         <p v-if="paid" class="flex items-center gap-2"><UiStatusBadge status="paid" /><span class="font-mono text-[11px] text-muted">{{ paid.reference }}</span></p>
         <template v-else>
-          <p class="label-caps !text-gold-600">Amount payable</p>
+          <p class="label-caps !text-primary">Amount payable</p>
           <p class="text-[11px] text-muted">All taxes included</p>
         </template>
       </div>

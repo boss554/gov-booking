@@ -13,8 +13,8 @@ defineProps<{
 
 <template>
   <aside class="overflow-hidden rounded-card bg-white shadow-card ring-1 ring-line">
-    <header class="bg-navy-950 px-4 py-3.5 text-white">
-      <p class="flex items-center gap-2 font-display font-bold"><Icon name="lucide:ticket" class="size-4 text-gold-300" /> Your basket</p>
+    <header class="bg-secondary-950 px-4 py-3.5 text-white">
+      <p class="flex items-center gap-2 font-display font-bold"><Icon name="lucide:ticket" class="size-4 text-primary-light" /> Your basket</p>
       <p class="mt-0.5 text-[11px] text-white/60">{{ visitDate ? formatLongDate(visitDate) : 'No date chosen yet' }}</p>
     </header>
     <div class="space-y-4 p-4">

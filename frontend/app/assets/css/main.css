@@ -1,90 +1,7 @@
 @import 'tailwindcss';
-
-/*
- * Design tokens taken from the video analysis (hex values are estimates).
- * Use them through Tailwind utilities, e.g. bg-navy-950, text-gold-500, font-display.
- */
-@theme {
-  /* Typography */
-  --font-display: 'Fraunces', ui-serif, Georgia, serif;
-  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
-
-  /* Brand */
-  --color-navy-950: #0e1424;
-  --color-navy-900: #141b2e;
-  --color-navy-800: #1a2238;
-  --color-navy-700: #252e47;
-  --color-cream: #faf7f1;
-  --color-gold-300: #e8c77e;
-  --color-gold-500: #c9953f;
-  --color-gold-600: #a9772b;
-
-  /* Venues */
-  --color-garden: #2a3350;
-  --color-library: #a87b2c;
-  --color-submarine: #1f8a78;
-  --color-lightshow: #6a3fc4;
-
-  /* Text and lines */
-  --color-ink: #141a2a;
-  --color-muted: #5b6275;
-  --color-line: #e8e3d9;
-
-  /* Status */
-  --color-success: #1e9e5a;
-  --color-success-soft: #e3f4ea;
-  --color-danger: #b4233c;
-  --color-danger-soft: #fbe6ea;
-  --color-info: #3b6fb6;
-  --color-info-soft: #e4eefb;
-  --color-warning: #a8741a;
-  --color-warning-soft: #fbf1dc;
-
-  /* Shape */
-  --radius-control: 0.625rem;
-  --radius-card: 1rem;
-  --shadow-card: 0 1px 2px rgb(20 26 42 / 0.04), 0 8px 24px rgb(20 26 42 / 0.06);
-  --shadow-raised: 0 2px 4px rgb(20 26 42 / 0.06), 0 16px 40px rgb(20 26 42 / 0.12);
-}
-
-/* Shared building blocks used across pages. */
-@utility container-page {
-  margin-inline: auto;
-  width: 100%;
-  max-width: 45rem;
-  padding-inline: 1rem;
-}
-
-@utility container-wide {
-  margin-inline: auto;
-  width: 100%;
-  max-width: 50rem;
-  padding-inline: 1rem;
-}
-
-@utility card {
-  border-radius: var(--radius-card);
-  border: 1px solid var(--color-line);
-  background-color: #fff;
-  box-shadow: var(--shadow-card);
-}
-
-@utility eyebrow {
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--color-gold-600);
-}
-
-@utility label-caps {
-  font-size: 0.625rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--color-muted);
-}
+@import './tokens.css';
+@import './theme.css';
+@import './components.css';
 
 @layer base {
   html {
@@ -92,11 +9,11 @@
   }
 
   body {
-    @apply bg-cream font-sans text-ink;
+    @apply bg-bg font-sans text-ink;
   }
 
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-gold-500;
+    @apply outline-2 outline-offset-2 outline-primary;
   }
 }
 

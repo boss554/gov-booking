@@ -16,10 +16,10 @@ const headerStatus = computed(() => props.ticket.status)
 
 <template>
   <article class="overflow-hidden rounded-card bg-white shadow-card ring-1 ring-line">
-    <header class="relative bg-navy-950 px-4 pt-3.5 pb-5 text-white">
+    <header class="relative bg-secondary-950 px-4 pt-3.5 pb-5 text-white">
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
-          <p class="text-[10px] font-semibold tracking-[0.2em] text-gold-300">ADMISSION TICKET</p>
+          <p class="text-[10px] font-semibold tracking-[0.2em] text-primary-light">ADMISSION TICKET</p>
           <p class="mt-1 truncate font-display text-lg font-bold">{{ ticket.holder_name }}</p>
           <p class="text-[11px] text-white/55">{{ categoryLabel(ticket.category) }} · {{ nationalityLabel(ticket.nationality, true) }}</p>
         </div>
@@ -29,8 +29,8 @@ const headerStatus = computed(() => props.ticket.status)
         </div>
       </div>
       <!-- perforation notches -->
-      <span class="absolute -bottom-2 -left-2 size-4 rounded-full bg-cream" />
-      <span class="absolute -right-2 -bottom-2 size-4 rounded-full bg-cream" />
+      <span class="absolute -bottom-2 -left-2 size-4 rounded-full bg-bg" />
+      <span class="absolute -right-2 -bottom-2 size-4 rounded-full bg-bg" />
     </header>
 
     <div class="px-5 pt-4 pb-3 text-center">

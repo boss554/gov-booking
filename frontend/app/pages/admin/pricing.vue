@@ -86,7 +86,7 @@ async function save() {
               <UiInput
                 v-model.number="draft[key(venue.slug, c)]" type="number" min="0" max="100000" prefix="₹" mono
                 class="w-36 [&_input]:text-right"
-                :class="{ '!border-gold-500 ring-2 ring-gold-500/20': Number(draft[key(venue.slug, c)]) !== original[key(venue.slug, c)] }"
+                :class="{ '!border-primary ring-2 ring-primary/20': Number(draft[key(venue.slug, c)]) !== original[key(venue.slug, c)] }"
               />
             </span>
           </label>

@@ -61,14 +61,14 @@ onMounted(() => input.value?.focus())
 <template>
   <div class="grid items-start gap-4 lg:grid-cols-[1fr_16rem]">
     <div class="space-y-4">
-      <section class="flex flex-wrap gap-x-8 gap-y-4 rounded-2xl border border-white/10 bg-navy-900 p-4">
+      <section class="flex flex-wrap gap-x-8 gap-y-4 rounded-2xl border border-white/10 bg-secondary-900 p-4">
         <div>
           <p class="mb-2 text-[10px] font-semibold tracking-[0.18em] text-white/50">VENUE</p>
           <div class="flex flex-wrap gap-2">
             <button
               v-for="v in venues" :key="v.slug" type="button"
               class="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-[13px] font-medium ring-1 transition"
-              :class="venue === v.slug ? 'bg-gold-500/15 text-gold-300 ring-gold-500/60' : 'text-white/70 ring-white/10 hover:bg-white/5'"
+              :class="venue === v.slug ? 'bg-primary/15 text-primary-light ring-primary/60' : 'text-white/70 ring-white/10 hover:bg-white/5'"
               @click="venue = v.slug"
             >
               <Icon :name="venueStyle(v.slug).icon" class="size-3.5" />{{ venueStyle(v.slug).short }}
@@ -85,7 +85,7 @@ onMounted(() => input.value?.focus())
             <button
               v-for="r in current.rooms" :key="r" type="button"
               class="size-9 rounded-lg text-sm font-semibold ring-1 transition"
-              :class="room === r ? 'bg-linear-to-b from-[#d4a24c] to-gold-600 text-white ring-gold-500' : 'text-white/70 ring-white/10 hover:bg-white/5'"
+              :class="room === r ? 'bg-linear-to-b from-[#d4a24c] to-primary-hover text-white ring-primary' : 'text-white/70 ring-white/10 hover:bg-white/5'"
               @click="room = r"
             >
               {{ r }}
@@ -111,7 +111,7 @@ onMounted(() => input.value?.focus())
         </p>
       </section>
 
-      <form class="rounded-2xl border border-white/10 bg-navy-900 p-4" @submit.prevent="verify">
+      <form class="rounded-2xl border border-white/10 bg-secondary-900 p-4" @submit.prevent="verify">
         <label for="barcode" class="mb-2 block text-[10px] font-semibold tracking-[0.18em] text-white/50">BARCODE</label>
         <div class="flex gap-2">
           <UiInput

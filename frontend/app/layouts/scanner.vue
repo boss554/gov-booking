@@ -11,7 +11,7 @@ async function signOut() {
 
 <template>
   <div class="min-h-dvh bg-[#0b1020] text-white">
-    <header class="border-b border-white/10 bg-navy-950">
+    <header class="border-b border-white/10 bg-secondary-950">
       <div class="mx-auto flex h-14 max-w-5xl items-center gap-3 px-4">
         <SiteLogo compact tile="gold" />
         <div class="leading-tight">

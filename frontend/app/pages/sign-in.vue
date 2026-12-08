@@ -129,18 +129,18 @@ const displayNumber = computed(() => `${countryCode.value} ${mobile.value.replac
           <p v-if="codeError" class="text-center text-xs text-danger" role="alert">{{ codeError }}</p>
           <UiButton type="submit" block size="lg" :loading="verifying" :disabled="code.length !== 6" icon-right="lucide:arrow-right">Verify and continue</UiButton>
           <div class="flex items-center justify-between text-[13px]">
-            <button type="button" class="inline-flex items-center gap-1 font-medium text-ink hover:text-gold-600" @click="step = 'number'">
+            <button type="button" class="inline-flex items-center gap-1 font-medium text-ink hover:text-primary-hover" @click="step = 'number'">
               <Icon name="lucide:arrow-left" class="size-3.5" /> Change number
             </button>
-            <button v-if="!resendIn" type="button" class="font-medium text-gold-600 hover:underline" :disabled="sending" @click="sendCode">Resend code</button>
+            <button v-if="!resendIn" type="button" class="font-medium text-primary-hover hover:underline" :disabled="sending" @click="sendCode">Resend code</button>
             <span v-else class="text-muted">Resend in 00:{{ String(resendIn).padStart(2, '0') }}</span>
           </div>
         </form>
       </template>
 
       <div class="mt-6 border-t border-line pt-4 text-center">
-        <NuxtLink to="/staff-login" class="inline-flex items-center gap-1.5 rounded-full bg-cream px-3 py-1 text-[11px] text-muted ring-1 ring-line hover:text-ink">
-          <Icon name="lucide:shield" class="size-3" /> Museum staff? <span class="font-semibold text-gold-600">Sign in here</span>
+        <NuxtLink to="/staff-login" class="inline-flex items-center gap-1.5 rounded-full bg-bg px-3 py-1 text-[11px] text-muted ring-1 ring-line hover:text-ink">
+          <Icon name="lucide:shield" class="size-3" /> Museum staff? <span class="font-semibold text-primary-hover">Sign in here</span>
         </NuxtLink>
       </div>
       <p v-if="config.public.showDemoAccounts" class="sr-only">Development build</p>

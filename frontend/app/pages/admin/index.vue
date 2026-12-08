@@ -94,7 +94,7 @@ async function sweep() {
 
       <div class="mt-4 grid gap-4 lg:grid-cols-2">
         <AdminChartCard title="Latest bookings" icon="lucide:book-marked">
-          <template #action><NuxtLink to="/admin/bookings" class="text-[12px] font-semibold text-gold-600 hover:underline">View all</NuxtLink></template>
+          <template #action><NuxtLink to="/admin/bookings" class="text-[12px] font-semibold text-primary-hover hover:underline">View all</NuxtLink></template>
           <ul class="divide-y divide-line">
             <li v-for="b in data.latest_bookings" :key="b.reference" class="flex items-center gap-3 py-2.5">
               <div class="min-w-0 flex-1">
@@ -110,7 +110,7 @@ async function sweep() {
           </ul>
         </AdminChartCard>
         <AdminChartCard title="Latest scans" icon="lucide:scan-line">
-          <template #action><NuxtLink to="/admin/scans" class="text-[12px] font-semibold text-gold-600 hover:underline">Full log</NuxtLink></template>
+          <template #action><NuxtLink to="/admin/scans" class="text-[12px] font-semibold text-primary-hover hover:underline">Full log</NuxtLink></template>
           <ul class="divide-y divide-line">
             <li v-for="s in data.latest_scans" :key="s.id" class="flex items-center gap-3 py-2.5">
               <UiIconTile :icon="s.result === 'allowed' ? (s.direction === 'exit' ? 'lucide:log-out' : 'lucide:log-in') : 'lucide:x'" :tone="s.result === 'allowed' ? 'green' : 'red'" size="sm" />

@@ -91,7 +91,7 @@ const shortcuts = computed(() => {
     <button
       type="button"
       class="flex h-11 w-full items-center gap-2 rounded-control border bg-white px-3 text-left text-sm transition"
-      :class="open ? 'border-gold-500 ring-2 ring-gold-500/20' : error ? 'border-danger/60 ring-2 ring-danger/10' : 'border-line hover:border-gold-500/40'"
+      :class="open ? 'border-primary ring-2 ring-primary/20' : error ? 'border-danger/60 ring-2 ring-danger/10' : 'border-line hover:border-primary/40'"
       :aria-expanded="open"
       @click="open = !open"
     >
@@ -122,8 +122,8 @@ const shortcuts = computed(() => {
               type="button"
               class="relative flex h-8 items-center justify-center rounded-lg text-xs transition"
               :class="[
-                day === model ? 'bg-linear-to-b from-[#d4a24c] to-gold-600 font-semibold text-white' : '',
-                isDisabled(day) ? 'cursor-not-allowed text-muted/40 line-through' : day !== model ? 'text-ink hover:bg-cream' : '',
+                day === model ? 'bg-linear-to-b from-[#d4a24c] to-primary-hover font-semibold text-white' : '',
+                isDisabled(day) ? 'cursor-not-allowed text-muted/40 line-through' : day !== model ? 'text-ink hover:bg-bg' : '',
                 day === minDate && day !== model ? 'font-semibold' : '',
               ]"
               :disabled="isDisabled(day)"
@@ -131,14 +131,14 @@ const shortcuts = computed(() => {
               @click="pick(day)"
             >
               {{ Number(day.slice(8)) }}
-              <span v-if="day === minDate && day !== model" class="absolute bottom-1 size-1 rounded-full bg-gold-500" />
+              <span v-if="day === minDate && day !== model" class="absolute bottom-1 size-1 rounded-full bg-primary" />
             </button>
           </template>
         </div>
         <div class="mt-3 grid grid-cols-3 gap-1.5 border-t border-line pt-3">
           <button
             v-for="s in shortcuts" :key="s.label" type="button"
-            class="rounded-lg border border-line py-1.5 text-[11px] font-medium hover:bg-cream disabled:opacity-40"
+            class="rounded-lg border border-line py-1.5 text-[11px] font-medium hover:bg-bg disabled:opacity-40"
             :disabled="!s.day" @click="pick(s.day)"
           >
             {{ s.label }}

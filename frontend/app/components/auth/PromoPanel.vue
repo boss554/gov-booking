@@ -1,8 +1,8 @@
 <template>
-  <div class="hidden rounded-3xl bg-navy-950 p-8 text-white shadow-raised md:block">
+  <div class="hidden rounded-3xl bg-secondary-950 p-8 text-white shadow-raised md:block">
     <UiIconTile icon="lucide:compass" tone="gold" />
     <p class="mt-6 font-display text-3xl leading-tight font-bold">
-      One number.<br><span class="text-gold-300">One barcode.</span><br>Three places.
+      One number.<br><span class="text-primary-light">One barcode.</span><br>Three places.
     </p>
     <p class="mt-4 text-[13px] leading-relaxed text-white/65">
       We identify you by your mobile number — no password to create or forget. Your tickets stay in one place and follow you to every gate.

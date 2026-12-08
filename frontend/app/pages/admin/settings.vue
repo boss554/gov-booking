@@ -52,7 +52,7 @@ async function save() {
           <UiFormField label="Support phone" :error="errors['identity.support_phone']"><UiInput v-model="form.identity.support_phone" icon="lucide:phone" /></UiFormField>
           <UiFormField label="Address" :error="errors['identity.address']"><UiInput v-model="form.identity.address" icon="lucide:map-pin" /></UiFormField>
           <UiFormField label="Directions" hint="Shown under the address on Plan your visit" :error="errors['identity.directions']">
-            <textarea v-model="form.identity.directions" rows="3" maxlength="500" class="w-full rounded-control border border-line bg-white px-3 py-2 text-sm outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20" />
+            <textarea v-model="form.identity.directions" rows="3" maxlength="500" class="w-full rounded-control border border-line bg-white px-3 py-2 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/20" />
           </UiFormField>
         </div>
       </AdminChartCard>

@@ -62,7 +62,7 @@ async function remove(gate: Gate) {
     <UiLoadingState v-if="!gates" />
     <div v-else class="card mt-5 overflow-hidden">
       <table class="w-full text-left text-[13px]">
-        <thead class="border-b border-line bg-cream/60"><tr class="label-caps [&>th]:px-4 [&>th]:py-3"><th>Code</th><th>Name</th><th class="text-center">Staff</th><th class="text-center">Scans</th><th /></tr></thead>
+        <thead class="border-b border-line bg-bg/60"><tr class="label-caps [&>th]:px-4 [&>th]:py-3"><th>Code</th><th>Name</th><th class="text-center">Staff</th><th class="text-center">Scans</th><th /></tr></thead>
         <tbody class="divide-y divide-line">
           <tr v-for="gate in gates" :key="gate.id" class="[&>td]:px-4 [&>td]:py-3">
             <td class="font-mono font-semibold">{{ gate.code }}</td>

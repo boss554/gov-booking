@@ -7,7 +7,7 @@ useSeoMeta({ title: notFound.value ? 'Page not found' : 'Something went wrong', 
 </script>
 
 <template>
-  <div class="flex min-h-dvh flex-col items-center justify-center bg-cream px-4 text-center">
+  <div class="flex min-h-dvh flex-col items-center justify-center bg-bg px-4 text-center">
     <SiteLogo compact />
     <p class="eyebrow mt-8">{{ error.statusCode }}</p>
     <h1 class="mt-2 font-display text-4xl font-bold">{{ notFound ? 'We couldn’t find that page' : 'Something went wrong' }}</h1>

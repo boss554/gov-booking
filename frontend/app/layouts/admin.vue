@@ -31,11 +31,11 @@ async function signOut() {
 </script>
 
 <template>
-  <div class="min-h-dvh bg-cream lg:pl-44">
+  <div class="min-h-dvh bg-bg lg:pl-44">
     <!-- Sidebar -->
-    <div v-if="drawer" class="fixed inset-0 z-40 bg-navy-950/40 lg:hidden" @click="drawer = false" />
+    <div v-if="drawer" class="fixed inset-0 z-40 bg-secondary-950/40 lg:hidden" @click="drawer = false" />
     <aside
-      class="fixed inset-y-0 left-0 z-50 flex w-44 flex-col bg-navy-950 text-white/70 transition-transform lg:translate-x-0"
+      class="fixed inset-y-0 left-0 z-50 flex w-44 flex-col bg-secondary-950 text-white/70 transition-transform lg:translate-x-0"
       :class="drawer ? 'translate-x-0' : '-translate-x-full'"
     >
       <NuxtLink to="/admin" class="flex h-16 items-center border-b border-white/10 px-3">
@@ -45,7 +45,7 @@ async function signOut() {
         <NuxtLink
           v-for="item in visible" :key="item.to" :to="item.to"
           class="relative flex items-center gap-3 rounded-lg px-3 py-2 text-[13px] font-medium transition"
-          :class="isActive(item.to) ? 'bg-white/8 text-white before:absolute before:inset-y-1.5 before:-left-3 before:w-1 before:rounded-r before:bg-gold-500' : 'hover:bg-white/5 hover:text-white'"
+          :class="isActive(item.to) ? 'bg-white/8 text-white before:absolute before:inset-y-1.5 before:-left-3 before:w-1 before:rounded-r before:bg-primary' : 'hover:bg-white/5 hover:text-white'"
         >
           <Icon :name="item.icon" class="size-4" />
           <span class="flex-1">{{ item.label }}</span>
@@ -66,7 +66,7 @@ async function signOut() {
       </div>
     </aside>
 
-    <header class="sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-line bg-cream/90 px-4 backdrop-blur-md sm:px-6">
+    <header class="sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-line bg-bg/90 px-4 backdrop-blur-md sm:px-6">
       <button type="button" class="-ml-1 rounded-lg p-2 lg:hidden" aria-label="Open menu" @click="drawer = true">
         <Icon name="lucide:menu" class="size-5" />
       </button>

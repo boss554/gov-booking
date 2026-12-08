@@ -51,7 +51,7 @@ export default defineNuxtConfig({
     defaults: { weights: [400, 500, 600, 700] },
     families: [
       { name: 'Fraunces', provider: 'google', weights: [600, 700] },
-      { name: 'Inter', provider: 'google' },
+      { name: 'Montserrat', provider: 'google', weights: [400, 500, 600, 700] },
       { name: 'JetBrains Mono', provider: 'google', weights: [400, 500, 600] },
     ],
   },

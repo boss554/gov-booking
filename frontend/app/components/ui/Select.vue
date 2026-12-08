@@ -74,7 +74,7 @@ function onKey(e: KeyboardEvent) {
       class="flex w-full items-center gap-2 rounded-control border bg-white px-3 text-left text-sm transition focus:outline-none focus-visible:ring-2 disabled:cursor-not-allowed disabled:opacity-60"
       :class="[
         compact ? 'h-10' : 'h-11',
-        open ? 'border-gold-500 ring-2 ring-gold-500/20' : error ? 'border-danger/60' : 'border-line hover:border-gold-500/40',
+        open ? 'border-primary ring-2 ring-primary/20' : error ? 'border-danger/60' : 'border-line hover:border-primary/40',
       ]"
       @click="open = !open"
     >
@@ -86,7 +86,7 @@ function onKey(e: KeyboardEvent) {
     <Transition name="pop">
       <div v-if="open" class="absolute z-40 mt-1.5 w-full min-w-48 overflow-hidden rounded-xl border border-line bg-white shadow-raised">
         <div v-if="searchable" class="border-b border-line p-2">
-          <div class="flex h-9 items-center gap-2 rounded-lg border border-gold-500/50 px-2.5 ring-2 ring-gold-500/15">
+          <div class="flex h-9 items-center gap-2 rounded-lg border border-primary/50 px-2.5 ring-2 ring-primary/15">
             <Icon name="lucide:search" class="size-3.5 text-muted" />
             <input ref="searchInput" v-model="term" :placeholder="searchPlaceholder" class="min-w-0 flex-1 bg-transparent text-sm outline-none">
           </div>
@@ -98,7 +98,7 @@ function onKey(e: KeyboardEvent) {
             role="option"
             :aria-selected="option.value === model"
             class="flex cursor-pointer items-center gap-2 rounded-lg px-2.5 py-2 text-sm"
-            :class="[i === active ? 'bg-cream' : '', option.value === model ? 'bg-[#f6ecd9] text-gold-600' : 'text-ink']"
+            :class="[i === active ? 'bg-bg' : '', option.value === model ? 'bg-primary-soft text-primary' : 'text-ink']"
             @mouseenter="active = i"
             @click="choose(option)"
           >

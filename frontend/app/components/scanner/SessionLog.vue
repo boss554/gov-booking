@@ -7,7 +7,7 @@ const allowed = computed(() => props.entries.filter(e => e.result === 'allowed')
 </script>
 
 <template>
-  <aside class="flex flex-col rounded-2xl border border-white/10 bg-navy-900">
+  <aside class="flex flex-col rounded-2xl border border-white/10 bg-secondary-900">
     <header class="flex items-center justify-between border-b border-white/10 px-4 py-3">
       <div>
         <p class="font-display text-sm font-bold">This session</p>

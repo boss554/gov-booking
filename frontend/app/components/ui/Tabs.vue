@@ -12,7 +12,7 @@ const model = defineModel<T>({ required: true })
       role="tab"
       :aria-selected="model === tab.value"
       class="-mb-px inline-flex items-center gap-2 border-b-2 px-3 py-2.5 text-sm font-medium whitespace-nowrap transition"
-      :class="model === tab.value ? 'border-gold-500 text-gold-600' : 'border-transparent text-muted hover:text-ink'"
+      :class="model === tab.value ? 'border-primary text-primary-hover' : 'border-transparent text-muted hover:text-ink'"
       @click="model = tab.value"
     >
       <Icon v-if="tab.icon" :name="tab.icon" class="size-4" />

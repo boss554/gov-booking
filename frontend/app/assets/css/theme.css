@@ -1,0 +1,55 @@
+/*
+ * Tailwind v4 @theme bindings mapped to NMHC CSS custom properties.
+ * Use semantic utilities across components: bg-primary, text-primary, bg-secondary-950, bg-bg, text-ink, etc.
+ */
+@theme {
+  /* Typography */
+  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+  --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Brand */
+  --color-primary: var(--theme-primary);
+  --color-primary-hover: var(--theme-primary-hover);
+  --color-primary-light: var(--theme-primary-light);
+  --color-primary-soft: var(--theme-primary-soft);
+
+  --color-secondary-950: var(--theme-secondary-950);
+  --color-secondary-900: var(--theme-secondary-900);
+  --color-secondary-800: var(--theme-secondary-800);
+  --color-secondary-700: var(--theme-secondary-700);
+
+  /* Surfaces & Text */
+  --color-bg: var(--theme-bg);
+  --color-surface: var(--theme-surface);
+  --color-surface-alt: var(--theme-surface-alt);
+  --color-ink: var(--theme-ink);
+  --color-muted: var(--theme-muted);
+  --color-line: var(--theme-line);
+
+  /* Venues */
+  --color-garden: var(--theme-garden);
+  --color-library: var(--theme-library);
+  --color-submarine: var(--theme-submarine);
+  --color-lightshow: var(--theme-lightshow);
+
+  /* Status */
+  --color-success: var(--theme-success);
+  --color-success-soft: var(--theme-success-soft);
+  --color-success-dark: var(--theme-success-dark);
+  --color-success-darker: var(--theme-success-darker);
+  --color-danger: var(--theme-danger);
+  --color-danger-soft: var(--theme-danger-soft);
+  --color-danger-dark: var(--theme-danger-dark);
+  --color-danger-darker: var(--theme-danger-darker);
+  --color-info: var(--theme-info);
+  --color-info-soft: var(--theme-info-soft);
+  --color-warning: var(--theme-warning);
+  --color-warning-soft: var(--theme-warning-soft);
+
+  /* Shape & Elevation */
+  --radius-control: var(--theme-radius-control);
+  --radius-card: var(--theme-radius-card);
+  --shadow-card: var(--theme-shadow-card);
+  --shadow-raised: var(--theme-shadow-raised);
+}

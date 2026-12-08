@@ -120,7 +120,7 @@ function toggleVenue(slug: VenueSlug) {
             </div>
           </div>
         </div>
-        <div class="mt-3 rounded-xl bg-cream/70 p-3 ring-1 ring-line">
+        <div class="mt-3 rounded-xl bg-bg/70 p-3 ring-1 ring-line">
           <p class="label-caps">Gate access</p>
           <div class="mt-1.5 flex flex-wrap gap-1">
             <UiVenueChip v-for="v in user.venues" :key="v" :slug="v" />
@@ -159,9 +159,9 @@ function toggleVenue(slug: VenueSlug) {
           <UiSelect v-model="form.gate_id" :options="gateOptions" />
         </UiFormField>
         <UiFormField v-if="form.role === 'scanner'" label="Gate access" hint="Leave all unchecked to allow every venue" :error="errors.venues">
-          <div class="space-y-2 rounded-xl bg-cream/60 p-3 ring-1 ring-line">
+          <div class="space-y-2 rounded-xl bg-bg/60 p-3 ring-1 ring-line">
             <label v-for="v in gateVenues" :key="v.value" class="flex cursor-pointer items-center gap-2.5 text-sm">
-              <input type="checkbox" class="size-4 accent-gold-500" :checked="form.venues.includes(v.value)" @change="toggleVenue(v.value)">
+              <input type="checkbox" class="size-4 accent-primary" :checked="form.venues.includes(v.value)" @change="toggleVenue(v.value)">
               {{ v.label }}
             </label>
           </div>

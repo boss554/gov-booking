@@ -44,12 +44,12 @@ v-for="card in [
       </div>
     </div>
 
-    <section class="mt-6 rounded-3xl bg-navy-950 p-7 text-white shadow-raised sm:p-9">
+    <section class="mt-6 rounded-3xl bg-secondary-950 p-7 text-white shadow-raised sm:p-9">
       <h2 class="font-display text-2xl font-bold">At the gate</h2>
       <p class="mt-1 text-[13px] text-white/60">Every entrance and exit is scanned. Here is what the reader is checking.</p>
       <ol class="mt-5 space-y-2.5">
         <li v-for="(rule, i) in GATE_RULES" :key="i" class="flex items-center gap-3 rounded-xl bg-white/5 px-4 py-3 ring-1 ring-white/10">
-          <span class="flex size-6 shrink-0 items-center justify-center rounded-full bg-gold-500/20 text-[11px] font-semibold text-gold-300">{{ i + 1 }}</span>
+          <span class="flex size-6 shrink-0 items-center justify-center rounded-full bg-primary/20 text-[11px] font-semibold text-primary-light">{{ i + 1 }}</span>
           <span class="text-[13px] text-white/80">{{ rule }}</span>
         </li>
       </ol>
@@ -64,7 +64,7 @@ v-for="card in [
             :aria-expanded="openFaq === i" @click="openFaq = openFaq === i ? null : i"
           >
             {{ item.question }}
-            <span class="flex size-6 shrink-0 items-center justify-center rounded-md bg-cream">
+            <span class="flex size-6 shrink-0 items-center justify-center rounded-md bg-bg">
               <Icon name="lucide:chevron-down" class="size-4 text-muted transition duration-200" :class="{ 'rotate-180': openFaq === i }" />
             </span>
           </button>

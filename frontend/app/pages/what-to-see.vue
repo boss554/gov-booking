@@ -26,7 +26,7 @@ const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
             <UiIconTile :icon="venueStyle(venue.slug).icon" size="lg" class="!rounded-xl text-white" :class="venueStyle(venue.slug).header" />
             <div>
               <h2 class="font-display text-2xl font-bold">{{ venue.name }}</h2>
-              <p class="text-[13px] font-medium text-gold-600">{{ venue.subtitle }}</p>
+              <p class="text-[13px] font-medium text-primary-hover">{{ venue.subtitle }}</p>
             </div>
           </div>
           <p class="mt-4 text-[14px] leading-relaxed text-muted">{{ venue.description }}</p>
@@ -47,7 +47,7 @@ const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
           <ul class="mt-3 space-y-2.5 text-[13px]">
             <template v-if="venue.entry_rule === 'rooms'">
               <li v-for="room in venue.rooms" :key="room.number" class="flex gap-2.5">
-                <span class="mt-1.5 size-1.5 shrink-0 rounded-full bg-gold-500" />
+                <span class="mt-1.5 size-1.5 shrink-0 rounded-full bg-primary" />
                 Chamber {{ roman[room.number - 1] }} — {{ room.name }}
               </li>
             </template>

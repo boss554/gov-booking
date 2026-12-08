@@ -19,7 +19,7 @@ const { data, status } = await useAsyncData('admin-visitors', () => api<Paginate
     <div class="card overflow-hidden">
       <div class="overflow-x-auto">
         <table class="w-full min-w-[48rem] text-left text-[13px]">
-          <thead class="border-b border-line bg-cream/60">
+          <thead class="border-b border-line bg-bg/60">
             <tr class="label-caps [&>th]:px-4 [&>th]:py-3"><th>Visitor</th><th>Mobile</th><th>From</th><th>Rate</th><th class="text-center">Bookings</th><th class="text-right">Lifetime value</th><th class="text-right">Joined</th></tr>
           </thead>
           <tbody class="divide-y divide-line" :class="{ 'opacity-60': status === 'pending' }">

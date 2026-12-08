@@ -40,7 +40,7 @@ const example = computed(() => {
     </div>
 
     <div class="card mt-6 flex gap-3 p-5 text-[13px]">
-      <Icon name="lucide:info" class="mt-0.5 size-4 shrink-0 text-gold-600" />
+      <Icon name="lucide:info" class="mt-0.5 size-4 shrink-0 text-primary-hover" />
       <div class="space-y-1.5 text-muted">
         <p><strong class="text-ink">Worked example.</strong> An adult Indian visitor choosing the library and the light show pays {{ formatInr(example) }} — the garden pass plus both venues.</p>
         <p>Non-Indian visitors are charged the rate shown under "Foreign national". Your nationality is taken from the country in your booking details and can be adjusted per visitor.</p>

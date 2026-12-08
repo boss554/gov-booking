@@ -6,7 +6,7 @@ withDefaults(defineProps<{ light?: boolean, tile?: 'dark' | 'gold', compact?: bo
   <span class="inline-flex items-center gap-2.5">
     <span
       class="flex shrink-0 items-center justify-center rounded-xl shadow-sm"
-      :class="[small ? 'size-8' : 'size-9', tile === 'gold' ? 'bg-linear-to-b from-[#dcae5c] to-gold-600 text-white' : 'bg-navy-950 text-gold-300 ring-1 ring-white/10']"
+      :class="[small ? 'size-8' : 'size-9', tile === 'gold' ? 'bg-linear-to-b from-primary-light to-primary text-white' : 'bg-secondary-950 text-primary-light ring-1 ring-white/10']"
     >
       <!-- Original compass-rose mark -->
       <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
@@ -16,7 +16,7 @@ withDefaults(defineProps<{ light?: boolean, tile?: 'dark' | 'gold', compact?: bo
     </span>
     <span v-if="!compact" class="leading-none whitespace-nowrap">
       <span class="block font-display font-bold" :class="[light ? 'text-white' : 'text-ink', small ? 'text-[13px]' : 'text-[15px]']">Maritime Heritage</span>
-      <span class="mt-1 block text-[9px] font-semibold tracking-[0.3em] text-gold-500">MUSEUM</span>
+      <span class="mt-1 block text-[9px] font-semibold tracking-[0.3em] text-primary">MUSEUM</span>
     </span>
   </span>
 </template>

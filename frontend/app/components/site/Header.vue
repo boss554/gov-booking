@@ -27,7 +27,7 @@ async function signOut() {
 <template>
   <header
     class="no-print sticky top-0 z-40 transition-colors duration-300"
-    :class="solid ? 'border-b border-line/70 bg-cream/90 backdrop-blur-md' : 'bg-transparent'"
+    :class="solid ? 'border-b border-line/70 bg-bg/90 backdrop-blur-md' : 'bg-transparent'"
   >
     <div class="container-wide flex h-16 items-center gap-5">
       <NuxtLink to="/" aria-label="Maritime Heritage Museum home">
@@ -37,10 +37,10 @@ async function signOut() {
       <nav class="hidden items-center gap-5 md:flex" aria-label="Main">
         <NuxtLink
           v-for="link in links" :key="link.to" :to="link.to"
-          class="relative py-1 text-[13px] font-medium whitespace-nowrap transition after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:rounded after:bg-gold-500 after:transition hover:after:scale-x-100"
+          class="relative py-1 text-[13px] font-medium whitespace-nowrap transition after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:rounded after:bg-primary after:transition hover:after:scale-x-100"
           :class="[
             solid ? 'text-ink/80 hover:text-ink' : 'text-white/80 hover:text-white',
-            route.path === link.to ? '!text-gold-500 after:scale-x-100' : '',
+            route.path === link.to ? '!text-primary after:scale-x-100' : '',
           ]"
         >
           {{ link.label }}
@@ -53,7 +53,7 @@ async function signOut() {
             <template v-if="auth.signedIn">
               <NuxtLink
                 to="/my-tickets"
-                class="inline-flex items-center gap-2 rounded-full border border-line bg-white py-1 pr-3.5 pl-1 text-[13px] font-semibold whitespace-nowrap text-ink shadow-sm transition hover:border-gold-500/40"
+                class="inline-flex items-center gap-2 rounded-full border border-line bg-white py-1 pr-3.5 pl-1 text-[13px] font-semibold whitespace-nowrap text-ink shadow-sm transition hover:border-primary/40"
               >
                 <UiAvatar :initials="auth.visitor?.initials ?? 'V'" tone="gold" size="sm" />
                 {{ auth.displayName ?? 'My tickets' }}
@@ -82,11 +82,11 @@ async function signOut() {
     </div>
 
     <Transition name="pop">
-      <nav v-if="menuOpen" class="border-t border-line bg-cream px-4 pb-4 md:hidden" aria-label="Mobile">
+      <nav v-if="menuOpen" class="border-t border-line bg-bg px-4 pb-4 md:hidden" aria-label="Mobile">
         <NuxtLink
           v-for="link in links" :key="link.to" :to="link.to"
           class="block border-b border-line/60 py-3 text-sm font-medium"
-          :class="route.path === link.to ? 'text-gold-600' : 'text-ink'"
+          :class="route.path === link.to ? 'text-primary-hover' : 'text-ink'"
         >
           {{ link.label }}
         </NuxtLink>

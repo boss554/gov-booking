@@ -9,7 +9,7 @@ const badge = computed(() => dateBadge(props.booking.visit_date))
 <template>
   <article class="card overflow-hidden transition hover:shadow-raised">
     <div class="flex flex-wrap items-center gap-4 p-4">
-      <div class="flex size-12 shrink-0 flex-col items-center justify-center rounded-xl bg-linear-to-b from-[#d9ab5a] to-gold-600 text-white shadow-sm">
+      <div class="flex size-12 shrink-0 flex-col items-center justify-center rounded-xl bg-linear-to-b from-primary-light to-primary text-white shadow-sm">
         <span class="text-[9px] font-semibold tracking-wider">{{ badge.month }}</span>
         <span class="font-display text-lg leading-none font-bold">{{ badge.day }}</span>
       </div>
@@ -32,7 +32,7 @@ const badge = computed(() => dateBadge(props.booking.visit_date))
         </div>
       </div>
     </div>
-    <footer class="flex flex-wrap gap-2 border-t border-line bg-cream/40 px-4 py-2.5">
+    <footer class="flex flex-wrap gap-2 border-t border-line bg-bg/40 px-4 py-2.5">
       <span v-for="h in booking.holders" :key="h.code_suffix" class="inline-flex items-center gap-1.5 rounded-lg bg-white px-2 py-1 text-[11px] ring-1 ring-line">
         <Icon name="lucide:ticket" class="size-3 text-muted" /><span class="font-medium">{{ h.name }}</span><span class="font-mono text-muted">{{ h.code_suffix }}</span>
       </span>

@@ -18,7 +18,7 @@ const arcs = computed(() => {
 <template>
   <div class="flex items-center gap-5">
     <svg viewBox="0 0 100 100" class="size-28 shrink-0 -rotate-90" role="img" aria-label="Visitor mix">
-      <circle cx="50" cy="50" :r="R" fill="none" stroke="#efeae0" stroke-width="14" />
+      <circle cx="50" cy="50" :r="R" fill="none" stroke="var(--theme-surface-alt)" stroke-width="14" />
       <circle
         v-for="a in arcs" :key="a.label" cx="50" cy="50" :r="R" fill="none"
         :stroke="a.color" stroke-width="14" :stroke-dasharray="a.dash" :stroke-dashoffset="a.offset"

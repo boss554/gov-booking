@@ -1,0 +1,69 @@
+/*
+ * NMHC (National Maritime Heritage Complex) Design Tokens
+ * Reference: https://nmhc.in/
+ * Single source of truth for palette, typography, elevation, and semantic colors.
+ */
+:root {
+  /* Raw NMHC Palette */
+  --nmhc-bronze: #845f42;
+  --nmhc-bronze-dark: #6b4c34;
+  --nmhc-bronze-light: #9a7a5f;
+  --nmhc-bronze-tint: #f4efea;
+  --nmhc-indigo-950: #172047;
+  --nmhc-indigo-900: #1f2a5c;
+  --nmhc-indigo-800: #273471;
+  --nmhc-indigo-700: #34448c;
+  --nmhc-ivory: #faf8f5;
+  --nmhc-sand: #f5f2ec;
+  --nmhc-white: #ffffff;
+  --nmhc-charcoal: #1f2124;
+  --nmhc-slate: #69727d;
+  --nmhc-sand-line: #e6e0d8;
+
+  /* Semantic Brand Tokens */
+  --theme-primary: var(--nmhc-bronze);
+  --theme-primary-hover: var(--nmhc-bronze-dark);
+  --theme-primary-light: var(--nmhc-bronze-light);
+  --theme-primary-soft: var(--nmhc-bronze-tint);
+
+  --theme-secondary-950: var(--nmhc-indigo-950);
+  --theme-secondary-900: var(--nmhc-indigo-900);
+  --theme-secondary-800: var(--nmhc-indigo-800);
+  --theme-secondary-700: var(--nmhc-indigo-700);
+
+  /* Surface & Text Tokens */
+  --theme-bg: var(--nmhc-ivory);
+  --theme-surface: var(--nmhc-white);
+  --theme-surface-alt: var(--nmhc-sand);
+  --theme-ink: var(--nmhc-charcoal);
+  --theme-muted: var(--nmhc-slate);
+  --theme-line: var(--nmhc-sand-line);
+
+  /* Status Tokens */
+  --theme-success: #1e9e5a;
+  --theme-success-soft: #e3f4ea;
+  --theme-success-dark: #0f3a2a;
+  --theme-success-darker: #0c2a20;
+
+  --theme-danger: #b4233c;
+  --theme-danger-soft: #fbe6ea;
+  --theme-danger-dark: #3d1320;
+  --theme-danger-darker: #2a0e18;
+
+  --theme-info: #3b6fb6;
+  --theme-info-soft: #e4eefb;
+  --theme-warning: #a8741a;
+  --theme-warning-soft: #fbf1dc;
+
+  /* Venue Tokens */
+  --theme-garden: #273471;
+  --theme-library: #845f42;
+  --theme-submarine: #1f8a78;
+  --theme-lightshow: #6a3fc4;
+
+  /* Shape & Elevation */
+  --theme-radius-control: 0.625rem;
+  --theme-radius-card: 1rem;
+  --theme-shadow-card: 0 1px 2px rgb(31 33 36 / 0.04), 0 8px 24px rgb(31 33 36 / 0.06);
+  --theme-shadow-raised: 0 2px 4px rgb(31 33 36 / 0.06), 0 16px 40px rgb(31 33 36 / 0.12);
+}

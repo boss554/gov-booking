@@ -6,13 +6,13 @@ withDefaults(defineProps<{
 }>(), { tone: 'cream', size: 'md' })
 
 const tones = {
-  cream: 'bg-[#f4efe5] text-ink ring-1 ring-line',
-  gold: 'bg-linear-to-b from-[#d9ab5a] to-gold-600 text-white shadow-[0_6px_16px_-6px_rgb(169_119_43/0.8)]',
-  dark: 'bg-navy-900 text-white',
+  cream: 'bg-primary-soft text-ink ring-1 ring-line',
+  gold: 'bg-linear-to-b from-primary-light to-primary text-white shadow-[0_6px_16px_-6px_rgb(132_95_66/0.6)]',
+  dark: 'bg-secondary-900 text-white',
   glass: 'bg-white/15 text-white ring-1 ring-white/20',
   green: 'bg-success text-white',
   red: 'bg-danger text-white',
-  blue: 'bg-[#2f64b3] text-white',
+  blue: 'bg-info text-white',
 }
 </script>
 

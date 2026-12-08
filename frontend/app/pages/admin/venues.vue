@@ -138,7 +138,7 @@ const ruleOptions = [
           <UiFormField label="Short name" required hint="Used on chips, the scanner and scan messages" :error="errors.short_name"><UiInput v-model="form.short_name" placeholder="Gallery" /></UiFormField>
           <UiFormField label="Subtitle" required :error="errors.subtitle" class="sm:col-span-2"><UiInput v-model="form.subtitle" placeholder="Paintings of the fleet" /></UiFormField>
           <UiFormField label="Description" required :error="errors.description" class="sm:col-span-2">
-            <textarea v-model="form.description" rows="3" maxlength="1000" class="w-full rounded-control border border-line bg-white px-3 py-2 text-sm outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20" />
+            <textarea v-model="form.description" rows="3" maxlength="1000" class="w-full rounded-control border border-line bg-white px-3 py-2 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/20" />
           </UiFormField>
           <UiFormField label="Duration (minutes)" :error="errors.duration_minutes"><UiInput v-model.number="form.duration_minutes" type="number" min="1" /></UiFormField>
           <UiFormField label="Daily capacity" hint="Leave empty for no limit" :error="errors.daily_capacity"><UiInput v-model.number="form.daily_capacity" type="number" min="1" placeholder="No limit" /></UiFormField>
@@ -150,7 +150,7 @@ const ruleOptions = [
               <button
                 v-for="icon in VENUE_ICONS" :key="icon" type="button" :aria-label="icon" :aria-pressed="form.icon === icon"
                 class="flex size-9 items-center justify-center rounded-lg ring-1 transition"
-                :class="form.icon === icon ? 'bg-navy-950 text-white ring-navy-950' : 'bg-white text-muted ring-line hover:text-ink'"
+                :class="form.icon === icon ? 'bg-secondary-950 text-white ring-secondary-950' : 'bg-white text-muted ring-line hover:text-ink'"
                 @click="form.icon = icon"
               >
                 <Icon :name="`lucide:${icon}`" class="size-4" />
@@ -161,7 +161,7 @@ const ruleOptions = [
             <div class="flex flex-wrap gap-2">
               <button
                 v-for="(theme, key) in VENUE_THEMES" :key="key" type="button" :aria-label="theme.label" :title="theme.label"
-                class="size-9 rounded-full ring-offset-2 transition" :class="[theme.header, form.theme === key ? 'ring-2 ring-navy-950' : '']"
+                class="size-9 rounded-full ring-offset-2 transition" :class="[theme.header, form.theme === key ? 'ring-2 ring-secondary-950' : '']"
                 @click="form.theme = key"
               />
             </div>
@@ -201,7 +201,7 @@ const ruleOptions = [
         <UiFormField label="Prices per visitor (₹)" :error="Object.entries(errors).find(([k]) => k.startsWith('prices'))?.[1]">
           <div class="overflow-hidden rounded-xl ring-1 ring-line">
             <table class="w-full table-fixed text-[13px]">
-              <thead class="bg-cream/70"><tr class="label-caps [&>th]:px-3 [&>th]:py-2"><th class="w-32 text-left">Rate</th><th v-for="c in categories" :key="c">{{ categoryLabel(c) }}</th></tr></thead>
+              <thead class="bg-bg/70"><tr class="label-caps [&>th]:px-3 [&>th]:py-2"><th class="w-32 text-left">Rate</th><th v-for="c in categories" :key="c">{{ categoryLabel(c) }}</th></tr></thead>
               <tbody class="divide-y divide-line">
                 <tr v-for="n in nationalities" :key="n">
                   <td class="px-3 py-2 font-medium">{{ nationalityLabel(n) }}</td>

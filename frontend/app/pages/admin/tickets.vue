@@ -34,7 +34,7 @@ const venueOptions = computed(() => [{ value: '', label: 'All venues' }, ...cata
     <div class="card overflow-hidden">
       <div class="overflow-x-auto">
         <table class="w-full min-w-[46rem] text-left text-[13px]">
-          <thead class="border-b border-line bg-cream/60">
+          <thead class="border-b border-line bg-bg/60">
             <tr class="label-caps [&>th]:px-4 [&>th]:py-3"><th>Barcode</th><th>Visitor</th><th>Visit date</th><th>Access</th><th>Library rooms</th><th>Status</th></tr>
           </thead>
           <tbody class="divide-y divide-line" :class="{ 'opacity-60': status === 'pending' }">
@@ -49,7 +49,7 @@ const venueOptions = computed(() => [{ value: '', label: 'All venues' }, ...cata
               <td>
                 <div v-if="t.library" class="w-24">
                   <p class="text-[11px] font-semibold">{{ t.library.visited }}/{{ t.library.total }}</p>
-                  <div class="mt-1 h-1 rounded-full bg-line"><div class="h-full rounded-full bg-gold-500" :style="{ width: `${(t.library.visited / t.library.total) * 100}%` }" /></div>
+                  <div class="mt-1 h-1 rounded-full bg-line"><div class="h-full rounded-full bg-primary" :style="{ width: `${(t.library.visited / t.library.total) * 100}%` }" /></div>
                 </div>
                 <span v-else class="text-muted">—</span>
               </td>

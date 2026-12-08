@@ -26,7 +26,7 @@ const max = computed(() => wizard.config?.max_visitors ?? 10)
       <div v-for="(visitor, i) in wizard.state.visitors" :key="i" class="card p-4">
         <div class="mb-3 flex items-center justify-between">
           <p class="flex items-center gap-2 text-sm font-semibold">
-            <span class="flex size-5 items-center justify-center rounded-full bg-[#f4efe5] text-[11px]">{{ i + 1 }}</span>
+            <span class="flex size-5 items-center justify-center rounded-full bg-primary-soft text-[11px]">{{ i + 1 }}</span>
             Visitor {{ i + 1 }}
             <span v-if="wizard.quote?.per_visitor_inr[i] !== undefined" class="font-mono text-[11px] font-normal text-muted">{{ formatInr(wizard.quote.per_visitor_inr[i]) }}</span>
           </p>
@@ -53,7 +53,7 @@ const max = computed(() => wizard.config?.max_visitors ?? 10)
 
     <button
       type="button"
-      class="mt-3 flex w-full items-center justify-center gap-2 rounded-card border-2 border-dashed border-line py-3 text-sm font-medium text-muted transition hover:border-gold-500/50 hover:text-ink disabled:cursor-not-allowed disabled:opacity-50"
+      class="mt-3 flex w-full items-center justify-center gap-2 rounded-card border-2 border-dashed border-line py-3 text-sm font-medium text-muted transition hover:border-primary/50 hover:text-ink disabled:cursor-not-allowed disabled:opacity-50"
       :disabled="wizard.state.visitors.length >= max" @click="wizard.addVisitor()"
     >
       <Icon name="lucide:plus" class="size-4" />

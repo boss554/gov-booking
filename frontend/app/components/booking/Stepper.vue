@@ -9,7 +9,7 @@ const steps = ['Date & places', 'Visitors', 'Your details', 'Review & pay']
       <li class="flex items-center gap-2" :aria-current="step === i + 1 ? 'step' : undefined">
         <span
           class="flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold transition duration-300"
-          :class="step > i + 1 ? 'bg-success text-white' : step === i + 1 ? 'bg-linear-to-b from-[#d4a24c] to-gold-600 text-white shadow-[0_0_0_4px_rgb(201_149_63/0.18)]' : 'bg-white text-muted ring-1 ring-line'"
+          :class="step > i + 1 ? 'bg-success text-white' : step === i + 1 ? 'bg-linear-to-b from-primary-light to-primary text-white shadow-[0_0_0_4px_rgb(132_95_66/0.18)]' : 'bg-white text-muted ring-1 ring-line'"
         >
           <Icon v-if="step > i + 1" name="lucide:check" class="size-4" />
           <template v-else>{{ i + 1 }}</template>

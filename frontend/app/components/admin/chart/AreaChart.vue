@@ -1,11 +1,15 @@
 <script setup lang="ts">
+import { THEME_FALLBACKS, getThemeVar } from '~/utils/theme'
+
 /** Hand-drawn SVG line/area chart with a hover tooltip. */
 const props = withDefaults(defineProps<{
   points: { label: string, value: number }[]
   color?: string
   format?: (v: number) => string
   height?: number
-}>(), { color: '#c9953f', height: 150, format: (v: number) => String(v) })
+}>(), { color: THEME_FALLBACKS.primary, height: 150, format: (v: number) => String(v) })
+
+const resolvedColor = computed(() => props.color || getThemeVar('--theme-primary', THEME_FALLBACKS.primary))
 
 const W = 600
 const pad = { top: 10, bottom: 4 }
@@ -42,18 +46,18 @@ function onMove(event: MouseEvent) {
     <svg ref="svg" :viewBox="`0 0 ${W} ${height}`" class="w-full overflow-visible" :style="{ height: `${height}px` }" preserveAspectRatio="none" @mousemove="onMove" @mouseleave="hover = null">
       <defs>
         <linearGradient :id="gradientId" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0%" :stop-color="color" stop-opacity="0.28" />
-          <stop offset="100%" :stop-color="color" stop-opacity="0" />
+          <stop offset="0%" :stop-color="resolvedColor" stop-opacity="0.28" />
+          <stop offset="100%" :stop-color="resolvedColor" stop-opacity="0" />
         </linearGradient>
       </defs>
-      <line v-for="i in 3" :key="i" x1="0" :x2="W" :y1="(height / 4) * i" :y2="(height / 4) * i" stroke="#e8e3d9" stroke-dasharray="4 6" vector-effect="non-scaling-stroke" />
+      <line v-for="i in 3" :key="i" x1="0" :x2="W" :y1="(height / 4) * i" :y2="(height / 4) * i" stroke="var(--theme-line)" stroke-dasharray="4 6" vector-effect="non-scaling-stroke" />
       <path :d="area" :fill="`url(#${gradientId})`" />
-      <path :d="line" fill="none" :stroke="color" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round" />
-      <line v-if="hover !== null" :x1="coords[hover]!.x" :x2="coords[hover]!.x" y1="0" :y2="height" stroke="#141a2a" stroke-opacity="0.25" stroke-dasharray="3 4" vector-effect="non-scaling-stroke" />
+      <path :d="line" fill="none" :stroke="resolvedColor" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+      <line v-if="hover !== null" :x1="coords[hover]!.x" :x2="coords[hover]!.x" y1="0" :y2="height" stroke="var(--theme-ink)" stroke-opacity="0.25" stroke-dasharray="3 4" vector-effect="non-scaling-stroke" />
     </svg>
     <div
       v-if="hover !== null"
-      class="pointer-events-none absolute -translate-x-1/2 -translate-y-full rounded-md bg-navy-950 px-2 py-1 text-[10px] whitespace-nowrap text-white"
+      class="pointer-events-none absolute -translate-x-1/2 -translate-y-full rounded-md bg-secondary-950 px-2 py-1 text-[10px] whitespace-nowrap text-white"
       :style="{ left: `${(coords[hover]!.x / W) * 100}%`, top: `${coords[hover]!.y - 6}px` }"
     >
       <strong>{{ format(points[hover]!.value) }}</strong> <span class="text-white/60">{{ points[hover]!.label }}</span>

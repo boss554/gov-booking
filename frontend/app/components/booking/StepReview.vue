@@ -22,7 +22,7 @@ watchEffect(() => {
     </div>
 
     <div class="card overflow-hidden">
-      <div class="flex items-center gap-3 border-b border-line bg-cream/50 p-4">
+      <div class="flex items-center gap-3 border-b border-line bg-bg/50 p-4">
         <UiIconTile icon="lucide:calendar" tone="gold" />
         <div class="flex-1">
           <p class="label-caps">Visit date</p>
@@ -52,7 +52,7 @@ watchEffect(() => {
         <p class="label-caps">Visitors</p>
         <ul class="mt-2 divide-y divide-line">
           <li v-for="(v, i) in s.visitors" :key="i" class="flex items-center gap-3 py-2 text-[13px]">
-            <span class="flex size-5 items-center justify-center rounded-full bg-[#f4efe5] text-[11px]">{{ i + 1 }}</span>
+            <span class="flex size-5 items-center justify-center rounded-full bg-primary-soft text-[11px]">{{ i + 1 }}</span>
             <span class="flex-1 font-medium">{{ v.name }}</span>
             <UiPill size="xs">{{ categoryLabel(v.category) }}</UiPill>
             <UiPill size="xs">{{ nationalityLabel(v.nationality, true) }}</UiPill>

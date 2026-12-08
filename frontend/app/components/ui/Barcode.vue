@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import JsBarcode from 'jsbarcode'
+import { THEME_FALLBACKS, getThemeVar } from '~/utils/theme'
 
 /** Code 128 barcode drawn in the browser from the ticket code. */
 const props = withDefaults(defineProps<{ value: string, height?: number, dark?: boolean }>(), { height: 64 })
@@ -14,7 +15,7 @@ function draw() {
     width: 2,
     margin: 0,
     background: 'transparent',
-    lineColor: props.dark ? '#ffffff' : '#0e1424',
+    lineColor: props.dark ? '#ffffff' : getThemeVar('--theme-secondary-950', THEME_FALLBACKS.secondary950),
   })
 }
 

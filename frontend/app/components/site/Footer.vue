@@ -4,7 +4,7 @@ const year = new Date().getFullYear()
 </script>
 
 <template>
-  <footer class="no-print bg-navy-950 text-white/70">
+  <footer class="no-print bg-secondary-950 text-white/70">
     <div class="container-wide grid gap-10 py-12 sm:grid-cols-[1.6fr_1fr_1fr]">
       <div>
         <SiteLogo light tile="gold" />
@@ -19,7 +19,7 @@ const year = new Date().getFullYear()
         </div>
       </div>
       <div>
-        <p class="eyebrow !text-gold-500">Visit</p>
+        <p class="eyebrow !text-primary">Visit</p>
         <ul class="mt-4 space-y-2.5 text-[13px]">
           <li><NuxtLink to="/" class="hover:text-white">Home</NuxtLink></li>
           <li><NuxtLink to="/what-to-see" class="hover:text-white">What to see</NuxtLink></li>
@@ -29,7 +29,7 @@ const year = new Date().getFullYear()
         </ul>
       </div>
       <div>
-        <p class="eyebrow !text-gold-500">Contact</p>
+        <p class="eyebrow !text-primary">Contact</p>
         <ul v-if="site.settings" class="mt-4 space-y-3 text-[13px]">
           <li class="flex gap-2.5"><Icon name="lucide:map-pin" class="mt-0.5 size-4 shrink-0" />{{ site.settings.address }}</li>
           <li class="flex gap-2.5"><Icon name="lucide:phone" class="mt-0.5 size-4 shrink-0" />{{ site.settings.support_phone }}</li>

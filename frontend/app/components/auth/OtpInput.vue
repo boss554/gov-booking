@@ -53,7 +53,7 @@ watch(() => props.error, (e) => { if (e) boxes.value[0]?.focus() })
       inputmode="numeric" autocomplete="one-time-code" maxlength="6" :disabled="disabled"
       :aria-label="`Digit ${i + 1}`"
       class="size-12 rounded-xl border bg-white text-center font-display text-xl font-bold transition outline-none focus:ring-2"
-      :class="error ? 'border-danger/60 focus:ring-danger/20' : digit ? 'border-gold-500/60 focus:ring-gold-500/25' : 'border-line focus:border-gold-500 focus:ring-gold-500/25'"
+      :class="error ? 'border-danger/60 focus:ring-danger/20' : digit ? 'border-primary/60 focus:ring-primary/25' : 'border-line focus:border-primary focus:ring-primary/25'"
       @input="onInput(i, $event)" @keydown="onKeydown(i, $event)" @focus="($event.target as HTMLInputElement).select()"
     >
   </div>

@@ -40,7 +40,7 @@ const print = () => window.print()
           <p class="text-[13px] text-muted">Every scan recorded against this barcode.</p>
           <div class="mt-4">
             <TicketEntryTimeline v-if="ticket.history.length" :history="ticket.history" />
-            <div v-else class="rounded-xl border border-dashed border-line bg-cream/40 p-6 text-center">
+            <div v-else class="rounded-xl border border-dashed border-line bg-bg/40 p-6 text-center">
               <Icon name="lucide:scan-line" class="size-5 text-muted" />
               <p class="mt-2 text-[13px] font-semibold">Not scanned yet</p>
               <p class="text-[11px] text-muted">Show this barcode at the gate to begin your visit.</p>

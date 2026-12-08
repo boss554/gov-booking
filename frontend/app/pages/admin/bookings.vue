@@ -61,13 +61,13 @@ const open = (reference: string) => router.replace({ query: { ...route.query, re
     <div class="card overflow-hidden">
       <div class="overflow-x-auto">
         <table class="w-full min-w-[46rem] text-left text-[13px]">
-          <thead class="border-b border-line bg-cream/60">
+          <thead class="border-b border-line bg-bg/60">
             <tr class="label-caps [&>th]:px-4 [&>th]:py-3">
               <th>Reference</th><th>Visitor</th><th>Visit date</th><th>Places</th><th class="text-center">Guests</th><th class="text-right">Amount</th><th>Status</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-line" :class="{ 'opacity-60': status === 'pending' }">
-            <tr v-for="b in data?.data" :key="b.reference" class="cursor-pointer transition hover:bg-cream/50 [&>td]:px-4 [&>td]:py-3" @click="open(b.reference)">
+            <tr v-for="b in data?.data" :key="b.reference" class="cursor-pointer transition hover:bg-bg/50 [&>td]:px-4 [&>td]:py-3" @click="open(b.reference)">
               <td><p class="font-mono text-[12px] font-semibold">{{ b.reference }}</p><p class="text-[11px] text-muted">{{ formatDateTime(b.created_at) }}</p></td>
               <td><p class="font-medium">{{ b.visitor?.name }}</p><p class="text-[11px] text-muted">{{ b.visitor?.email }}</p></td>
               <td>{{ formatShortDate(b.visit_date) }}</td>
@@ -94,7 +94,7 @@ v-for="stat in [
             { label: 'Booked on', value: formatDateTime(detail.created_at) },
             { label: 'Total paid', value: formatInr(detail.total_inr) },
             { label: 'Payment ref', value: detail.payment?.reference ?? '—' },
-          ]" :key="stat.label" class="rounded-xl bg-cream/70 p-3 ring-1 ring-line">
+          ]" :key="stat.label" class="rounded-xl bg-bg/70 p-3 ring-1 ring-line">
             <p class="label-caps">{{ stat.label }}</p>
             <p class="mt-1 truncate text-[13px] font-semibold">{{ stat.value }}</p>
           </div>

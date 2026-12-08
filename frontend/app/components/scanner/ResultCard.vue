@@ -16,8 +16,8 @@ const venueStateLabel: Record<string, string> = { pending: 'Pending', inside: 'I
     :key="decision.scanned_at"
     class="animate-scan-pop rounded-2xl border p-5 shadow-[0_0_40px_-10px]"
     :class="allowed
-      ? 'border-success/60 bg-linear-to-br from-[#0f3a2a] to-[#0c2a20] shadow-success/40'
-      : 'border-danger/60 bg-linear-to-br from-[#3d1320] to-[#2a0e18] shadow-danger/40'"
+      ? 'border-success/60 bg-linear-to-br from-success-dark to-success-darker shadow-success/40'
+      : 'border-danger/60 bg-linear-to-br from-danger-dark to-danger-darker shadow-danger/40'"
     role="status" aria-live="assertive"
   >
     <div class="flex items-start gap-4">
@@ -49,7 +49,7 @@ const venueStateLabel: Record<string, string> = { pending: 'Pending', inside: 'I
               <span
                 v-for="room in venue.rooms" :key="room.number"
                 class="flex h-5 items-center justify-center rounded text-[10px] font-semibold"
-                :class="room.state === 'done' ? 'bg-success text-white' : room.state === 'inside' ? 'bg-gold-500 text-white' : 'bg-white/10 text-white/60'"
+                :class="room.state === 'done' ? 'bg-success text-white' : room.state === 'inside' ? 'bg-primary text-white' : 'bg-white/10 text-white/60'"
               >{{ room.number }}</span>
             </div>
           </template>
@@ -65,7 +65,7 @@ const venueStateLabel: Record<string, string> = { pending: 'Pending', inside: 'I
           <span
             v-for="a in decision.ticket.access" :key="a.venue"
             class="inline-flex items-center gap-1 rounded-md px-2 py-1 text-[11px] font-medium"
-            :class="a.venue === decision.venue ? 'bg-gold-500 text-navy-950' : 'bg-white/10 text-white/75'"
+            :class="a.venue === decision.venue ? 'bg-primary text-secondary-950' : 'bg-white/10 text-white/75'"
           >
             <Icon :name="venueStyle(a.venue).icon" class="size-3" />
             {{ a.rooms_total ? `${a.name} ${a.rooms_completed}/${a.rooms_total}` : a.name }}

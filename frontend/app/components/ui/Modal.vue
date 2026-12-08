@@ -17,7 +17,7 @@ onBeforeUnmount(() => { if (import.meta.client) document.body.style.overflow = '
       enter-active-class="transition duration-200" enter-from-class="opacity-0"
       leave-active-class="transition duration-150" leave-to-class="opacity-0"
     >
-      <div v-if="open" class="fixed inset-0 z-50 flex items-end justify-center bg-navy-950/40 p-0 backdrop-blur-sm sm:items-center sm:p-4" @click.self="open = false">
+      <div v-if="open" class="fixed inset-0 z-50 flex items-end justify-center bg-secondary-950/40 p-0 backdrop-blur-sm sm:items-center sm:p-4" @click.self="open = false">
         <div
           role="dialog" aria-modal="true" :aria-label="title"
           class="flex max-h-[92vh] w-full flex-col overflow-hidden rounded-t-2xl bg-white shadow-raised sm:rounded-2xl" :class="widths[props.width]"
@@ -32,7 +32,7 @@ onBeforeUnmount(() => { if (import.meta.client) document.body.style.overflow = '
             </button>
           </header>
           <div class="overflow-y-auto px-5 py-4"><slot /></div>
-          <footer v-if="$slots.footer" class="flex justify-end gap-2 border-t border-line bg-cream/50 px-5 py-3.5">
+          <footer v-if="$slots.footer" class="flex justify-end gap-2 border-t border-line bg-bg/50 px-5 py-3.5">
             <slot name="footer" />
           </footer>
         </div>

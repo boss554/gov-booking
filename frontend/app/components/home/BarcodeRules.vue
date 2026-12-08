@@ -1,8 +1,8 @@
 <template>
   <section class="container-wide">
-    <div class="grid gap-8 rounded-3xl bg-navy-950 p-8 text-white shadow-raised md:grid-cols-2 md:p-10">
+    <div class="grid gap-8 rounded-3xl bg-secondary-950 p-8 text-white shadow-raised md:grid-cols-2 md:p-10">
       <div>
-        <p class="eyebrow !text-gold-300">Good to know</p>
+        <p class="eyebrow !text-primary-light">Good to know</p>
         <h2 class="mt-2 font-display text-3xl font-bold">How the barcode works</h2>
         <p class="mt-4 text-[14px] leading-relaxed text-white/70">
           Our staff scan your barcode on the way in and on the way out. The system remembers where you have been,

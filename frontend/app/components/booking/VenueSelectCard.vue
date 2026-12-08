@@ -10,7 +10,7 @@ const style = computed(() => venueStyle(props.venue.slug))
   <button
     type="button"
     class="group flex flex-col overflow-hidden rounded-card bg-white text-left shadow-card transition duration-200 disabled:cursor-not-allowed disabled:opacity-50"
-    :class="selected ? 'ring-2 ring-gold-500 -translate-y-0.5 shadow-raised' : 'ring-1 ring-line hover:-translate-y-0.5 hover:ring-gold-500/40'"
+    :class="selected ? 'ring-2 ring-primary -translate-y-0.5 shadow-raised' : 'ring-1 ring-line hover:-translate-y-0.5 hover:ring-primary/40'"
     :aria-pressed="selected" :disabled="disabled"
     @click="$emit('toggle')"
   >
@@ -18,7 +18,7 @@ const style = computed(() => venueStyle(props.venue.slug))
       <UiIconTile :icon="style.icon" tone="glass" size="sm" />
       <span
         class="absolute top-3 right-3 flex size-5 items-center justify-center rounded-full ring-2 transition"
-        :class="selected ? 'bg-white text-gold-600 ring-white' : 'ring-white/60'"
+        :class="selected ? 'bg-white text-primary-hover ring-white' : 'ring-white/60'"
       >
         <Icon v-if="selected" name="lucide:check" class="size-3.5" />
       </span>

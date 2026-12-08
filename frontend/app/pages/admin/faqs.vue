@@ -86,7 +86,7 @@ async function remove(faq: Faq) {
       <form id="faq-form" class="space-y-4" @submit.prevent="save">
         <UiFormField label="Question" required :error="errors.question"><UiInput v-model="form.question" /></UiFormField>
         <UiFormField label="Answer" required :error="errors.answer">
-          <textarea v-model="form.answer" rows="5" maxlength="2000" class="w-full rounded-control border border-line bg-white px-3 py-2 text-sm outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20" />
+          <textarea v-model="form.answer" rows="5" maxlength="2000" class="w-full rounded-control border border-line bg-white px-3 py-2 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/20" />
         </UiFormField>
         <div class="grid grid-cols-2 gap-3">
           <UiFormField label="Position" hint="Lower numbers show first" :error="errors.sort_order"><UiInput v-model.number="form.sort_order" type="number" min="0" /></UiFormField>

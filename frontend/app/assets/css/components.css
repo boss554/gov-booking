@@ -1,0 +1,39 @@
+/*
+ * Shared semantic component utilities used across pages and layouts.
+ */
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 45rem;
+  padding-inline: 1rem;
+}
+
+@utility container-wide {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 50rem;
+  padding-inline: 1rem;
+}
+
+@utility card {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-line);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+@utility eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+@utility label-caps {
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
