@@ -1,0 +1,3 @@
+# Each app has its own .gitignore; this covers the repository root.
+*.mp4
+.DS_Store

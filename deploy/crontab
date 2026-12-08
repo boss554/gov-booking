@@ -1,0 +1,2 @@
+# Laravel scheduler: tickets:expire (00:05 IST), OTP pruning, expired token pruning.
+* * * * * www-data cd /var/www/museum/backend && php artisan schedule:run >> /dev/null 2>&1

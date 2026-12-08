@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /book
+Disallow: /bookings/
+Disallow: /my-tickets
+Disallow: /sign-in
+Disallow: /staff-login
+Disallow: /scanner
+Disallow: /admin
