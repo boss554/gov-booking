@@ -24,7 +24,9 @@ export function useApi() {
     baseURL,
     headers: { Accept: 'application/json' },
     onRequest({ request, options }) {
-      const token = isStaffPath(String(request)) ? staffToken.value : visitorToken.value
+      const token = isStaffPath(String(request))
+        ? (useStaffAuth().token ?? staffToken.value)
+        : (useVisitorAuth().token ?? visitorToken.value)
       if (token) options.headers.set('Authorization', `Bearer ${token}`)
     },
     onResponseError({ request, response }) {
@@ -32,13 +34,24 @@ export function useApi() {
       if (response.status !== 401 || !import.meta.client || path.endsWith('/login')) return
 
       const staff = isStaffPath(path)
-      if (staff) staffToken.value = null
-      else visitorToken.value = null
+      if (staff) {
+        useStaffAuth().token = null
+        staffToken.value = null
+      }
+      else {
+        useVisitorAuth().token = null
+        visitorToken.value = null
+      }
 
-      nuxtApp.runWithContext(() => navigateTo({
-        path: staff ? '/staff-login' : '/sign-in',
-        query: { redirect: useRoute().fullPath },
-      }))
+      const loginPath = staff ? '/staff-login' : '/sign-in'
+      nuxtApp.runWithContext(() => {
+        const currentRoute = useRoute()
+        if (currentRoute.path === loginPath) return
+        return navigateTo({
+          path: loginPath,
+          query: { redirect: currentRoute.fullPath },
+        })
+      })
     },
   })
 }

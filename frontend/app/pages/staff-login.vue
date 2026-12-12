@@ -25,8 +25,8 @@ async function submit() {
   loading.value = true
   try {
     const home = await staff.login(email.value.trim(), password.value)
-    const redirect = typeof route.query.redirect === 'string' && route.query.redirect.startsWith('/') ? route.query.redirect : null
-    await navigateTo(redirect && (redirect.startsWith(home) || staff.user?.role !== 'scanner') ? redirect : home)
+    const redirect = typeof route.query.redirect === 'string' && route.query.redirect.startsWith('/') && !route.query.redirect.startsWith('/staff-login') ? route.query.redirect : null
+    await navigateTo(redirect && (redirect.startsWith(home) || staff.user?.role !== 'scanner') ? redirect : home, { replace: true })
   }
   catch (e) {
     error.value = toApiError(e).message

@@ -30,7 +30,7 @@ const dialOptions = computed(() => {
 })
 
 const validNumber = computed(() => countryCode.value === '+91' ? /^[6-9]\d{9}$/.test(mobile.value.replace(/\D/g, '')) : /^\d{6,14}$/.test(mobile.value.replace(/\D/g, '')))
-const redirectTo = computed(() => typeof route.query.redirect === 'string' && route.query.redirect.startsWith('/') ? route.query.redirect : '/book')
+const redirectTo = computed(() => typeof route.query.redirect === 'string' && route.query.redirect.startsWith('/') && !route.query.redirect.startsWith('/sign-in') ? route.query.redirect : '/book')
 
 function startCountdown(seconds: number) {
   resendIn.value = seconds
@@ -79,7 +79,7 @@ async function verify() {
   try {
     const data = await auth.verifyCode(e164.value, code.value)
     toast.success(data.is_new || !data.visitor.first_name ? 'Mobile verified' : `Welcome back, ${data.visitor.first_name}`)
-    await navigateTo(redirectTo.value)
+    await navigateTo(redirectTo.value, { replace: true })
   }
   catch (error) {
     codeError.value = toApiError(error).message
